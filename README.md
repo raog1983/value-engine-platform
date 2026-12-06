@@ -25,3 +25,9 @@ See [SKILLS_INDEX.md](SKILLS_INDEX.md) for the original plan.
 
 To try the portfolio interface, install `requirements.txt` in a virtual environment
 and run `streamlit run app.py`. The SQLite example does not depend on Streamlit.
+
+## License scope
+
+The files under [`examples/temporal-memory/`](examples/temporal-memory/) are
+available under the [MIT License](examples/temporal-memory/LICENSE). That license
+does not cover the original Streamlit application or other files outside the example.
