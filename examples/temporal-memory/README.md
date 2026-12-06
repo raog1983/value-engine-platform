@@ -37,3 +37,8 @@ ordinary SQLite can do, not that a new database engine is needed.
 Next steps: document a benchmark with a conventional SQL control, add test cases for
 late-arriving updates and evidence completeness, then evaluate answer quality with
 an optional model using the same inputs and context budget.
+
+## License
+
+The files in this example directory are available under the [MIT License](LICENSE).
+The license does not extend to the rest of the repository.
